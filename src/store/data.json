@@ -1,0 +1,6068 @@
+{
+    "trains": [
+        {
+            "train_number": "12301",
+            "train_name": "Howrah – New Delhi Rajdhani Express",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "New Delhi",
+                "NDLS"
+            ],
+            "departure": "17:00",
+            "arrival": "10:00",
+            "duration": "17h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 5000,
+                "2A": 3300,
+                "3A": 2000
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12027",
+            "train_name": "Chennai – Bengaluru Shatabdi Express",
+            "source": "Chennai",
+            "source_alias": [
+                "Chennai",
+                "MAS"
+            ],
+            "destination": "Bengaluru",
+            "destination_alias": [
+                "Bengaluru",
+                "Bangalore",
+                "SBC"
+            ],
+            "departure": "06:00",
+            "arrival": "09:15",
+            "duration": "3h 15m",
+            "class": [
+                "CC",
+                "EC"
+            ],
+            "price": {
+                "CC": 900,
+                "EC": 1800
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12956",
+            "train_name": "Mumbai – New Delhi Superfast Express",
+            "source": "Mumbai",
+            "source_alias": [
+                "Mumbai",
+                "BCT",
+                "CSMT"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "New Delhi",
+                "NDLS"
+            ],
+            "departure": "18:00",
+            "arrival": "11:30",
+            "duration": "17h 30m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 2800,
+                "3A": 1800,
+                "SL": 900
+            },
+            "days": "M T W T F S"
+        },
+        {
+            "train_number": "12243",
+            "train_name": "Chennai – Hyderabad Shatabdi Express",
+            "source": "Chennai",
+            "source_alias": [
+                "Chennai",
+                "MAS"
+            ],
+            "destination": "Hyderabad",
+            "destination_alias": [
+                "Hyderabad",
+                "HYD",
+                "HYB"
+            ],
+            "departure": "07:00",
+            "arrival": "13:40",
+            "duration": "6h 40m",
+            "class": [
+                "CC",
+                "EC"
+            ],
+            "price": {
+                "CC": 1100,
+                "EC": 2000
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12393",
+            "train_name": "Pune – New Delhi Express",
+            "source": "Pune",
+            "source_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "New Delhi",
+                "NDLS"
+            ],
+            "departure": "17:20",
+            "arrival": "05:30",
+            "duration": "12h 10m",
+            "class": [
+                "1A",
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "1A": 4600,
+                "2A": 3200,
+                "3A": 2000,
+                "SL": 1200
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12621",
+            "train_name": "Bengaluru – Mumbai Express",
+            "source": "Bengaluru",
+            "source_alias": [
+                "Bengaluru",
+                "Bangalore",
+                "SBC"
+            ],
+            "destination": "Mumbai",
+            "destination_alias": [
+                "Mumbai",
+                "BCT",
+                "CSMT"
+            ],
+            "departure": "08:00",
+            "arrival": "18:20",
+            "duration": "10h 20m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 2500,
+                "3A": 1600,
+                "SL": 800
+            },
+            "days": "M T W T F"
+        },
+        {
+            "train_number": "12779",
+            "train_name": "Hyderabad – New Delhi Express",
+            "source": "Hyderabad",
+            "source_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "New Delhi",
+                "NDLS"
+            ],
+            "departure": "15:10",
+            "arrival": "05:45",
+            "duration": "14h 35m",
+            "class": [
+                "1A",
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "1A": 4800,
+                "2A": 3300,
+                "3A": 2100,
+                "SL": 1200
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12808",
+            "train_name": "Kolkata – Mumbai Duronto Express",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "HWH"
+            ],
+            "destination": "Mumbai",
+            "destination_alias": [
+                "Mumbai",
+                "BCT",
+                "CSMT"
+            ],
+            "departure": "08:00",
+            "arrival": "04:00",
+            "duration": "20h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 5200,
+                "2A": 3500,
+                "3A": 2200
+            },
+            "days": "T T S"
+        },
+        {
+            "train_number": "12411",
+            "train_name": "New Delhi – Pune Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "destination": "Pune",
+            "destination_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "departure": "10:30",
+            "arrival": "23:15",
+            "duration": "12h 45m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3100,
+                "3A": 2000,
+                "SL": 1100
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12245",
+            "train_name": "Bengaluru – Hyderabad Superfast",
+            "source": "Bengaluru",
+            "source_alias": [
+                "Bengaluru",
+                "SBC",
+                "Bangalore"
+            ],
+            "destination": "Hyderabad",
+            "destination_alias": [
+                "Hyderabad",
+                "HYB"
+            ],
+            "departure": "07:45",
+            "arrival": "13:00",
+            "duration": "5h 15m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 2000,
+                "3A": 1300,
+                "SL": 700
+            },
+            "days": "M T W T F S"
+        },
+        {
+            "train_number": "12990",
+            "train_name": "Mumbai – Pune Intercity Express",
+            "source": "Mumbai",
+            "source_alias": [
+                "Mumbai",
+                "BCT",
+                "CSMT"
+            ],
+            "destination": "Pune",
+            "destination_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "departure": "06:30",
+            "arrival": "09:00",
+            "duration": "2h 30m",
+            "class": [
+                "CC",
+                "2S"
+            ],
+            "price": {
+                "CC": 400,
+                "2S": 120
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12145",
+            "train_name": "New Delhi – Chennai Mail",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "destination": "Chennai",
+            "destination_alias": [
+                "Chennai",
+                "MAS"
+            ],
+            "departure": "20:00",
+            "arrival": "10:30",
+            "duration": "14h 30m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3300,
+                "3A": 2100,
+                "SL": 1200
+            },
+            "days": "M T W T F S"
+        },
+        {
+            "train_number": "12675",
+            "train_name": "Pune – Bengaluru Express",
+            "source": "Pune",
+            "source_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "destination": "Bengaluru",
+            "destination_alias": [
+                "Bengaluru",
+                "SBC"
+            ],
+            "departure": "05:50",
+            "arrival": "12:30",
+            "duration": "6h 40m",
+            "class": [
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "3A": 1800,
+                "SL": 900
+            },
+            "days": "M W F S S"
+        },
+        {
+            "train_number": "12726",
+            "train_name": "Hyderabad – Mumbai Express",
+            "source": "Hyderabad",
+            "source_alias": [
+                "Hyderabad",
+                "HYB"
+            ],
+            "destination": "Mumbai",
+            "destination_alias": [
+                "Mumbai",
+                "BCT",
+                "CSMT"
+            ],
+            "departure": "19:30",
+            "arrival": "09:00",
+            "duration": "13h 30m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3000,
+                "3A": 2000,
+                "SL": 1100
+            },
+            "days": "T T S S"
+        },
+        {
+            "train_number": "12267",
+            "train_name": "Chennai – New Delhi Superfast Express",
+            "source": "Chennai",
+            "source_alias": [
+                "Chennai",
+                "MAS"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "departure": "18:15",
+            "arrival": "07:00",
+            "duration": "12h 45m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3500,
+                "3A": 2300,
+                "SL": 1300
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12954",
+            "train_name": "Mumbai – Bengaluru Express",
+            "source": "Mumbai",
+            "source_alias": [
+                "Mumbai",
+                "BCT",
+                "CSMT"
+            ],
+            "destination": "Bengaluru",
+            "destination_alias": [
+                "Bengaluru",
+                "SBC",
+                "Bangalore"
+            ],
+            "departure": "08:00",
+            "arrival": "20:30",
+            "duration": "12h 30m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3500,
+                "3A": 2300,
+                "SL": 1200
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12321",
+            "train_name": "Howrah – Chennai Mail",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "destination": "Chennai",
+            "destination_alias": [
+                "Chennai",
+                "MAS"
+            ],
+            "departure": "12:00",
+            "arrival": "02:00",
+            "duration": "14h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3200,
+                "3A": 2100,
+                "SL": 1100
+            },
+            "days": "M T W T F S"
+        },
+        {
+            "train_number": "12433",
+            "train_name": "New Delhi – Bengaluru Rajdhani Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "New Delhi",
+                "NDLS"
+            ],
+            "destination": "Bengaluru",
+            "destination_alias": [
+                "Bengaluru",
+                "SBC"
+            ],
+            "departure": "16:30",
+            "arrival": "08:00",
+            "duration": "15h 30m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 5400,
+                "2A": 3600,
+                "3A": 2400
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12567",
+            "train_name": "Bengaluru – New Delhi Duronto Express",
+            "source": "Bengaluru",
+            "source_alias": [
+                "Bengaluru",
+                "SBC",
+                "Bangalore"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "departure": "07:00",
+            "arrival": "19:00",
+            "duration": "12h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 5500,
+                "2A": 3700,
+                "3A": 2600
+            },
+            "days": "T F S S"
+        },
+        {
+            "train_number": "12641",
+            "train_name": "Pune – Hyderabad Express",
+            "source": "Pune",
+            "source_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "destination": "Hyderabad",
+            "destination_alias": [
+                "Hyderabad",
+                "HYB"
+            ],
+            "departure": "14:00",
+            "arrival": "02:00",
+            "duration": "12h 00m",
+            "class": [
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "3A": 2000,
+                "SL": 1000
+            },
+            "days": "M T W T F S"
+        },
+        {
+            "train_number": "12705",
+            "train_name": "Mumbai – New Delhi Duronto Express",
+            "source": "Mumbai",
+            "source_alias": [
+                "Mumbai",
+                "BCT",
+                "CSMT"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "departure": "22:00",
+            "arrival": "14:30",
+            "duration": "16h 30m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 5600,
+                "2A": 3800,
+                "3A": 2500
+            },
+            "days": "W S"
+        },
+        {
+            "train_number": "12916",
+            "train_name": "Hyderabad – Mumbai Superfast",
+            "source": "Hyderabad",
+            "source_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "destination": "Mumbai",
+            "destination_alias": [
+                "Mumbai",
+                "BCT",
+                "CSMT"
+            ],
+            "departure": "10:30",
+            "arrival": "23:00",
+            "duration": "12h 30m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3000,
+                "3A": 2000,
+                "SL": 1200
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12345",
+            "train_name": "Kolkata – Pune Express",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "destination": "Pune",
+            "destination_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "departure": "15:00",
+            "arrival": "07:00",
+            "duration": "16h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "1A": 5200,
+                "2A": 3400,
+                "3A": 2200,
+                "SL": 1200
+            },
+            "days": "M T W T F S"
+        },
+        {
+            "train_number": "12421",
+            "train_name": "New Delhi – Hyderabad Superfast Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "destination": "Hyderabad",
+            "destination_alias": [
+                "Hyderabad",
+                "HYB"
+            ],
+            "departure": "18:00",
+            "arrival": "08:30",
+            "duration": "14h 30m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3500,
+                "3A": 2400,
+                "SL": 1400
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12717",
+            "train_name": "Bengaluru – Mumbai Duronto Express",
+            "source": "Bengaluru",
+            "source_alias": [
+                "Bengaluru",
+                "SBC",
+                "Bangalore"
+            ],
+            "destination": "Mumbai",
+            "destination_alias": [
+                "Mumbai",
+                "BCT",
+                "CSMT"
+            ],
+            "departure": "05:00",
+            "arrival": "15:00",
+            "duration": "10h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 5400,
+                "2A": 3600,
+                "3A": 2400
+            },
+            "days": "T T S S"
+        },
+        {
+            "train_number": "12367",
+            "train_name": "Chennai – Pune Express",
+            "source": "Chennai",
+            "source_alias": [
+                "Chennai",
+                "MAS"
+            ],
+            "destination": "Pune",
+            "destination_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "departure": "08:00",
+            "arrival": "20:30",
+            "duration": "12h 30m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3500,
+                "3A": 2300,
+                "SL": 1200
+            },
+            "days": "M T W T F"
+        },
+        {
+            "train_number": "12920",
+            "train_name": "Mumbai – Bengaluru Rajdhani Express",
+            "source": "Mumbai",
+            "source_alias": [
+                "Mumbai",
+                "BCT",
+                "CSMT"
+            ],
+            "destination": "Bengaluru",
+            "destination_alias": [
+                "Bengaluru",
+                "SBC",
+                "Bangalore"
+            ],
+            "departure": "07:00",
+            "arrival": "19:30",
+            "duration": "12h 30m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 5500,
+                "2A": 3700,
+                "3A": 2500
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12231",
+            "train_name": "Hyderabad – Pune Express",
+            "source": "Hyderabad",
+            "source_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "destination": "Pune",
+            "destination_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "departure": "14:00",
+            "arrival": "02:00",
+            "duration": "12h 00m",
+            "class": [
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "3A": 2000,
+                "SL": 1100
+            },
+            "days": "T S S"
+        },
+        {
+            "train_number": "12389",
+            "train_name": "Kolkata – Bengaluru Express",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "destination": "Bengaluru",
+            "destination_alias": [
+                "Bengaluru",
+                "SBC",
+                "Bangalore"
+            ],
+            "departure": "11:00",
+            "arrival": "23:30",
+            "duration": "12h 30m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3300,
+                "3A": 2200,
+                "SL": 1200
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12129",
+            "train_name": "New Delhi – Hyderabad Rajdhani Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "destination": "Hyderabad",
+            "destination_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "departure": "18:45",
+            "arrival": "08:30",
+            "duration": "13h 45m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 5400,
+                "2A": 3600,
+                "3A": 2400
+            },
+            "days": "M T W T F S"
+        },
+        {
+            "train_number": "12755",
+            "train_name": "Pune – Kolkata Express",
+            "source": "Pune",
+            "source_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "destination": "Kolkata",
+            "destination_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "departure": "09:00",
+            "arrival": "03:00",
+            "duration": "18h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "1A": 5300,
+                "2A": 3500,
+                "3A": 2200,
+                "SL": 1300
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12457",
+            "train_name": "Chennai – New Delhi Rajdhani Express",
+            "source": "Chennai",
+            "source_alias": [
+                "Chennai",
+                "MAS"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "departure": "13:00",
+            "arrival": "03:00",
+            "duration": "14h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 5600,
+                "2A": 3800,
+                "3A": 2500
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12611",
+            "train_name": "Bengaluru – Pune Superfast Express",
+            "source": "Bengaluru",
+            "source_alias": [
+                "Bengaluru",
+                "SBC",
+                "Bangalore"
+            ],
+            "destination": "Pune",
+            "destination_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "departure": "07:30",
+            "arrival": "12:00",
+            "duration": "4h 30m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 2800,
+                "3A": 1900,
+                "SL": 1000
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12885",
+            "train_name": "Hyderabad – Kolkata Express",
+            "source": "Hyderabad",
+            "source_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "destination": "Kolkata",
+            "destination_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "departure": "06:15",
+            "arrival": "22:00",
+            "duration": "15h 45m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3400,
+                "3A": 2300,
+                "SL": 1300
+            },
+            "days": "M T W T F"
+        },
+        {
+            "train_number": "12333",
+            "train_name": "New Delhi – Pune Duronto Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "destination": "Pune",
+            "destination_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "departure": "14:00",
+            "arrival": "04:00",
+            "duration": "14h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 5800,
+                "2A": 4000,
+                "3A": 2800
+            },
+            "days": "T S S"
+        },
+        {
+            "train_number": "12413",
+            "train_name": "Mumbai – Hyderabad Mail",
+            "source": "Mumbai",
+            "source_alias": [
+                "Mumbai",
+                "BCT",
+                "CSMT"
+            ],
+            "destination": "Hyderabad",
+            "destination_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "departure": "21:00",
+            "arrival": "10:00",
+            "duration": "13h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3000,
+                "3A": 2000,
+                "SL": 1200
+            },
+            "days": "M T W T F S"
+        },
+        {
+            "train_number": "12259",
+            "train_name": "Chennai – Pune Superfast",
+            "source": "Chennai",
+            "source_alias": [
+                "Chennai",
+                "MAS"
+            ],
+            "destination": "Pune",
+            "destination_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "departure": "08:30",
+            "arrival": "20:00",
+            "duration": "11h 30m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3500,
+                "3A": 2300,
+                "SL": 1200
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12721",
+            "train_name": "New Delhi – Bengaluru Superfast Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "destination": "Bengaluru",
+            "destination_alias": [
+                "Bengaluru",
+                "SBC"
+            ],
+            "departure": "17:00",
+            "arrival": "06:45",
+            "duration": "13h 45m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3700,
+                "3A": 2500,
+                "SL": 1400
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12918",
+            "train_name": "Mumbai – Chennai Express",
+            "source": "Mumbai",
+            "source_alias": [
+                "Mumbai",
+                "BCT",
+                "CSMT"
+            ],
+            "destination": "Chennai",
+            "destination_alias": [
+                "Chennai",
+                "MAS"
+            ],
+            "departure": "19:00",
+            "arrival": "11:00",
+            "duration": "16h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3800,
+                "3A": 2600,
+                "SL": 1500
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12311",
+            "train_name": "Howrah – Hyderabad Superfast Express",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "destination": "Hyderabad",
+            "destination_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "departure": "13:00",
+            "arrival": "04:00",
+            "duration": "15h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3400,
+                "3A": 2300,
+                "SL": 1400
+            },
+            "days": "M T W T F S"
+        },
+        {
+            "train_number": "12481",
+            "train_name": "Pune – New Delhi Superfast Express",
+            "source": "Pune",
+            "source_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "departure": "21:00",
+            "arrival": "09:30",
+            "duration": "12h 30m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3600,
+                "3A": 2400,
+                "SL": 1300
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12633",
+            "train_name": "Chennai – Mumbai Duronto Express",
+            "source": "Chennai",
+            "source_alias": [
+                "Chennai",
+                "MAS"
+            ],
+            "destination": "Mumbai",
+            "destination_alias": [
+                "Mumbai",
+                "BCT",
+                "CSMT"
+            ],
+            "departure": "05:00",
+            "arrival": "17:00",
+            "duration": "12h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 5600,
+                "2A": 3800,
+                "3A": 2600
+            },
+            "days": "T S S"
+        },
+        {
+            "train_number": "12539",
+            "train_name": "New Delhi – Kolkata Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "destination": "Kolkata",
+            "destination_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "departure": "15:00",
+            "arrival": "04:00",
+            "duration": "13h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3400,
+                "3A": 2300,
+                "SL": 1400
+            },
+            "days": "M T W T F"
+        },
+        {
+            "train_number": "12253",
+            "train_name": "Hyderabad – Chennai Express",
+            "source": "Hyderabad",
+            "source_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "destination": "Chennai",
+            "destination_alias": [
+                "Chennai",
+                "MAS"
+            ],
+            "departure": "07:00",
+            "arrival": "15:00",
+            "duration": "8h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 2800,
+                "3A": 2000,
+                "SL": 1200
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12369",
+            "train_name": "Pune – Kolkata Duronto Express",
+            "source": "Pune",
+            "source_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "destination": "Kolkata",
+            "destination_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "departure": "18:00",
+            "arrival": "10:00",
+            "duration": "16h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 5700,
+                "2A": 3900,
+                "3A": 2700
+            },
+            "days": "T S S"
+        },
+        {
+            "train_number": "12711",
+            "train_name": "Bengaluru – New Delhi Duronto Express",
+            "source": "Bengaluru",
+            "source_alias": [
+                "Bengaluru",
+                "SBC",
+                "Bangalore"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "departure": "07:00",
+            "arrival": "19:00",
+            "duration": "12h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 5500,
+                "2A": 3700,
+                "3A": 2600
+            },
+            "days": "T F S S"
+        },
+        {
+            "train_number": "12429",
+            "train_name": "Mumbai – Hyderabad Rajdhani Express",
+            "source": "Mumbai",
+            "source_alias": [
+                "Mumbai",
+                "BCT",
+                "CSMT"
+            ],
+            "destination": "Hyderabad",
+            "destination_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "departure": "20:00",
+            "arrival": "08:30",
+            "duration": "12h 30m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 5400,
+                "2A": 3600,
+                "3A": 2400
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12347",
+            "train_name": "Kolkata – Pune Superfast Express",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "destination": "Pune",
+            "destination_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "departure": "11:00",
+            "arrival": "23:00",
+            "duration": "12h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3500,
+                "3A": 2300,
+                "SL": 1400
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12924",
+            "train_name": "Hyderabad – Bengaluru Express",
+            "source": "Hyderabad",
+            "source_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "destination": "Bengaluru",
+            "destination_alias": [
+                "Bengaluru",
+                "SBC",
+                "Bangalore"
+            ],
+            "departure": "06:30",
+            "arrival": "12:30",
+            "duration": "6h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 2800,
+                "3A": 2000,
+                "SL": 1200
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12681",
+            "train_name": "Chennai – Pune Rajdhani Express",
+            "source": "Chennai",
+            "source_alias": [
+                "Chennai",
+                "MAS"
+            ],
+            "destination": "Pune",
+            "destination_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "departure": "18:00",
+            "arrival": "08:00",
+            "duration": "14h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 5500,
+                "2A": 3700,
+                "3A": 2500
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12313",
+            "train_name": "New Delhi – Kolkata Superfast Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "destination": "Kolkata",
+            "destination_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "departure": "15:00",
+            "arrival": "03:00",
+            "duration": "12h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3200,
+                "3A": 2200,
+                "SL": 1300
+            },
+            "days": "M T W T F"
+        },
+        {
+            "train_number": "12455",
+            "train_name": "Mumbai – New Delhi Duronto Express",
+            "source": "Mumbai",
+            "source_alias": [
+                "Mumbai",
+                "BCT",
+                "CSMT"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "departure": "23:00",
+            "arrival": "13:30",
+            "duration": "14h 30m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 6000,
+                "2A": 4000,
+                "3A": 2800
+            },
+            "days": "T T S"
+        },
+        {
+            "train_number": "12399",
+            "train_name": "Howrah – Pune Express",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "destination": "Pune",
+            "destination_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "departure": "12:00",
+            "arrival": "02:00",
+            "duration": "14h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "1A": 5200,
+                "2A": 3500,
+                "3A": 2300,
+                "SL": 1400
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12547",
+            "train_name": "Delhi – Hyderabad Duronto Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "destination": "Hyderabad",
+            "destination_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "departure": "05:00",
+            "arrival": "17:00",
+            "duration": "12h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 5900,
+                "2A": 4100,
+                "3A": 2900
+            },
+            "days": "T F S S"
+        },
+        {
+            "train_number": "12659",
+            "train_name": "Bengaluru – Chennai Express",
+            "source": "Bengaluru",
+            "source_alias": [
+                "Bengaluru",
+                "SBC",
+                "Bangalore"
+            ],
+            "destination": "Chennai",
+            "destination_alias": [
+                "Chennai",
+                "MAS"
+            ],
+            "departure": "06:00",
+            "arrival": "11:00",
+            "duration": "5h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 2500,
+                "3A": 1800,
+                "SL": 1000
+            },
+            "days": "M T W T F S"
+        },
+        {
+            "train_number": "12928",
+            "train_name": "Mumbai – Kolkata Superfast Express",
+            "source": "Mumbai",
+            "source_alias": [
+                "Mumbai",
+                "BCT",
+                "CSMT"
+            ],
+            "destination": "Kolkata",
+            "destination_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "departure": "20:00",
+            "arrival": "10:00",
+            "duration": "14h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3700,
+                "3A": 2600,
+                "SL": 1500
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12375",
+            "train_name": "New Delhi – Bengaluru Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "destination": "Bengaluru",
+            "destination_alias": [
+                "Bengaluru",
+                "SBC",
+                "Bangalore"
+            ],
+            "departure": "14:00",
+            "arrival": "04:00",
+            "duration": "14h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3600,
+                "3A": 2500,
+                "SL": 1400
+            },
+            "days": "M T W T F"
+        },
+        {
+            "train_number": "12793",
+            "train_name": "Hyderabad – Pune Superfast Express",
+            "source": "Hyderabad",
+            "source_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "destination": "Pune",
+            "destination_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "departure": "18:00",
+            "arrival": "06:00",
+            "duration": "12h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3400,
+                "3A": 2300,
+                "SL": 1300
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12271",
+            "train_name": "Kolkata – Bengaluru Rajdhani Express",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "destination": "Bengaluru",
+            "destination_alias": [
+                "Bengaluru",
+                "SBC",
+                "Bangalore"
+            ],
+            "departure": "18:00",
+            "arrival": "10:00",
+            "duration": "16h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 5600,
+                "2A": 3800,
+                "3A": 2600
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12323",
+            "train_name": "New Delhi – Hyderabad Mail",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "destination": "Hyderabad",
+            "destination_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "departure": "21:30",
+            "arrival": "11:00",
+            "duration": "13h 30m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3100,
+                "3A": 2200,
+                "SL": 1300
+            },
+            "days": "T T S"
+        },
+        {
+            "train_number": "12635",
+            "train_name": "Pune – Mumbai Express",
+            "source": "Pune",
+            "source_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "destination": "Mumbai",
+            "destination_alias": [
+                "Mumbai",
+                "BCT",
+                "CSMT"
+            ],
+            "departure": "07:00",
+            "arrival": "10:00",
+            "duration": "3h 00m",
+            "class": [
+                "CC",
+                "2S"
+            ],
+            "price": {
+                "CC": 500,
+                "2S": 150
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12463",
+            "train_name": "Chennai – Kolkata Superfast Express",
+            "source": "Chennai",
+            "source_alias": [
+                "Chennai",
+                "MAS"
+            ],
+            "destination": "Kolkata",
+            "destination_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "departure": "08:00",
+            "arrival": "22:00",
+            "duration": "14h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3600,
+                "3A": 2500,
+                "SL": 1500
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12908",
+            "train_name": "Bengaluru – Hyderabad Duronto Express",
+            "source": "Bengaluru",
+            "source_alias": [
+                "Bengaluru",
+                "SBC",
+                "Bangalore"
+            ],
+            "destination": "Hyderabad",
+            "destination_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "departure": "05:00",
+            "arrival": "11:00",
+            "duration": "6h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 5400,
+                "2A": 3600,
+                "3A": 2500
+            },
+            "days": "T S S"
+        },
+        {
+            "train_number": "12619",
+            "train_name": "Pune – New Delhi Rajdhani Express",
+            "source": "Pune",
+            "source_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "departure": "17:00",
+            "arrival": "07:00",
+            "duration": "14h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 5800,
+                "2A": 4000,
+                "3A": 2800
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12355",
+            "train_name": "Howrah – Mumbai Superfast Express",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "destination": "Mumbai",
+            "destination_alias": [
+                "Mumbai",
+                "BCT",
+                "CSMT"
+            ],
+            "departure": "07:00",
+            "arrival": "23:00",
+            "duration": "16h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3700,
+                "3A": 2600,
+                "SL": 1500
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12475",
+            "train_name": "Chennai – Pune Express",
+            "source": "Chennai",
+            "source_alias": [
+                "Chennai",
+                "MAS"
+            ],
+            "destination": "Pune",
+            "destination_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "departure": "10:00",
+            "arrival": "22:00",
+            "duration": "12h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3400,
+                "3A": 2300,
+                "SL": 1300
+            },
+            "days": "M T W T F"
+        },
+        {
+            "train_number": "12729",
+            "train_name": "Hyderabad – New Delhi Rajdhani Express",
+            "source": "Hyderabad",
+            "source_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "departure": "16:45",
+            "arrival": "05:30",
+            "duration": "12h 45m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 5600,
+                "2A": 3800,
+                "3A": 2600
+            },
+            "days": "M T W T F S"
+        },
+        {
+            "train_number": "12387",
+            "train_name": "Kolkata – Pune Superfast Express",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "destination": "Pune",
+            "destination_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "departure": "09:00",
+            "arrival": "21:00",
+            "duration": "12h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3600,
+                "3A": 2500,
+                "SL": 1400
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12439",
+            "train_name": "New Delhi – Chennai Superfast Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "destination": "Chennai",
+            "destination_alias": [
+                "Chennai",
+                "MAS"
+            ],
+            "departure": "22:00",
+            "arrival": "12:00",
+            "duration": "14h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3800,
+                "3A": 2600,
+                "SL": 1500
+            },
+            "days": "M T W T F"
+        },
+        {
+            "train_number": "12765",
+            "train_name": "Bengaluru – Mumbai Duronto Express",
+            "source": "Bengaluru",
+            "source_alias": [
+                "Bengaluru",
+                "SBC",
+                "Bangalore"
+            ],
+            "destination": "Mumbai",
+            "destination_alias": [
+                "Mumbai",
+                "BCT",
+                "CSMT"
+            ],
+            "departure": "06:00",
+            "arrival": "16:00",
+            "duration": "10h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 5500,
+                "2A": 3700,
+                "3A": 2500
+            },
+            "days": "T S S"
+        },
+        {
+            "train_number": "12691",
+            "train_name": "Pune – Hyderabad Superfast Express",
+            "source": "Pune",
+            "source_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "destination": "Hyderabad",
+            "destination_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "departure": "18:30",
+            "arrival": "07:00",
+            "duration": "12h 30m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3500,
+                "3A": 2400,
+                "SL": 1400
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12481",
+            "train_name": "Mumbai – New Delhi Duronto Express",
+            "source": "Mumbai",
+            "source_alias": [
+                "Mumbai",
+                "BCT",
+                "CSMT"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "departure": "23:50",
+            "arrival": "13:10",
+            "duration": "13h 20m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 5800,
+                "2A": 4000,
+                "3A": 2800
+            },
+            "days": "T T S"
+        },
+        {
+            "train_number": "12343",
+            "train_name": "Howrah – Bengaluru Express",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "destination": "Bengaluru",
+            "destination_alias": [
+                "Bengaluru",
+                "SBC",
+                "Bangalore"
+            ],
+            "departure": "15:00",
+            "arrival": "03:00",
+            "duration": "12h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3500,
+                "3A": 2400,
+                "SL": 1400
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12499",
+            "train_name": "New Delhi – Pune Duronto Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "destination": "Pune",
+            "destination_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "departure": "20:00",
+            "arrival": "08:00",
+            "duration": "12h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 6000,
+                "2A": 4200,
+                "3A": 3000
+            },
+            "days": "W S S"
+        },
+        {
+            "train_number": "12369",
+            "train_name": "Hyderabad – Kolkata Superfast Express",
+            "source": "Hyderabad",
+            "source_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "destination": "Kolkata",
+            "destination_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "departure": "09:00",
+            "arrival": "01:00",
+            "duration": "16h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3800,
+                "3A": 2700,
+                "SL": 1600
+            },
+            "days": "M T W T F"
+        },
+        {
+            "train_number": "12653",
+            "train_name": "Bengaluru – Pune Express",
+            "source": "Bengaluru",
+            "source_alias": [
+                "Bengaluru",
+                "SBC",
+                "Bangalore"
+            ],
+            "destination": "Pune",
+            "destination_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "departure": "06:00",
+            "arrival": "12:00",
+            "duration": "6h 00m",
+            "class": [
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "3A": 1800,
+                "SL": 1000
+            },
+            "days": "M T W T F S"
+        },
+        {
+            "train_number": "12944",
+            "train_name": "Mumbai – Hyderabad Rajdhani Express",
+            "source": "Mumbai",
+            "source_alias": [
+                "Mumbai",
+                "BCT",
+                "CSMT"
+            ],
+            "destination": "Hyderabad",
+            "destination_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "departure": "20:00",
+            "arrival": "08:00",
+            "duration": "12h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 5500,
+                "2A": 3700,
+                "3A": 2500
+            },
+            "days": "M T W T F S"
+        },
+        {
+            "train_number": "12357",
+            "train_name": "Howrah – Pune Superfast Express",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "destination": "Pune",
+            "destination_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "departure": "10:00",
+            "arrival": "22:00",
+            "duration": "12h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3600,
+                "3A": 2500,
+                "SL": 1400
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12443",
+            "train_name": "New Delhi – Hyderabad Duronto Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "destination": "Hyderabad",
+            "destination_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "departure": "21:00",
+            "arrival": "09:00",
+            "duration": "12h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 6000,
+                "2A": 4200,
+                "3A": 3000
+            },
+            "days": "T S S"
+        },
+        {
+            "train_number": "12739",
+            "train_name": "Bengaluru – Chennai Superfast Express",
+            "source": "Bengaluru",
+            "source_alias": [
+                "Bengaluru",
+                "SBC",
+                "Bangalore"
+            ],
+            "destination": "Chennai",
+            "destination_alias": [
+                "Chennai",
+                "MAS"
+            ],
+            "departure": "07:00",
+            "arrival": "12:30",
+            "duration": "5h 30m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 2600,
+                "3A": 1800,
+                "SL": 1100
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12932",
+            "train_name": "Mumbai – Kolkata Duronto Express",
+            "source": "Mumbai",
+            "source_alias": [
+                "Mumbai",
+                "BCT",
+                "CSMT"
+            ],
+            "destination": "Kolkata",
+            "destination_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "departure": "22:00",
+            "arrival": "14:00",
+            "duration": "16h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 6100,
+                "2A": 4300,
+                "3A": 3100
+            },
+            "days": "T T S"
+        },
+        {
+            "train_number": "12315",
+            "train_name": "New Delhi – Pune Superfast Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "destination": "Pune",
+            "destination_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "departure": "19:00",
+            "arrival": "07:30",
+            "duration": "12h 30m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3800,
+                "3A": 2600,
+                "SL": 1500
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12647",
+            "train_name": "Chennai – Hyderabad Mail",
+            "source": "Chennai",
+            "source_alias": [
+                "Chennai",
+                "MAS"
+            ],
+            "destination": "Hyderabad",
+            "destination_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "departure": "15:00",
+            "arrival": "23:00",
+            "duration": "8h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3000,
+                "3A": 2200,
+                "SL": 1300
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12385",
+            "train_name": "Pune – Kolkata Superfast Express",
+            "source": "Pune",
+            "source_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "destination": "Kolkata",
+            "destination_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "departure": "12:00",
+            "arrival": "04:00",
+            "duration": "16h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3600,
+                "3A": 2500,
+                "SL": 1500
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12423",
+            "train_name": "New Delhi – Hyderabad Superfast Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "destination": "Hyderabad",
+            "destination_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "departure": "17:00",
+            "arrival": "05:30",
+            "duration": "12h 30m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3600,
+                "3A": 2500,
+                "SL": 1500
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12703",
+            "train_name": "Bengaluru – Pune Duronto Express",
+            "source": "Bengaluru",
+            "source_alias": [
+                "Bengaluru",
+                "SBC",
+                "Bangalore"
+            ],
+            "destination": "Pune",
+            "destination_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "departure": "06:00",
+            "arrival": "12:00",
+            "duration": "6h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 5600,
+                "2A": 3800,
+                "3A": 2600
+            },
+            "days": "T S S"
+        },
+        {
+            "train_number": "12613",
+            "train_name": "Mumbai – Bengaluru Superfast Express",
+            "source": "Mumbai",
+            "source_alias": [
+                "Mumbai",
+                "BCT",
+                "CSMT"
+            ],
+            "destination": "Bengaluru",
+            "destination_alias": [
+                "Bengaluru",
+                "SBC",
+                "Bangalore"
+            ],
+            "departure": "18:00",
+            "arrival": "06:30",
+            "duration": "12h 30m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3800,
+                "3A": 2600,
+                "SL": 1500
+            },
+            "days": "M T W T F S"
+        },
+        {
+            "train_number": "12359",
+            "train_name": "Howrah – Hyderabad Duronto Express",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "destination": "Hyderabad",
+            "destination_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "departure": "10:00",
+            "arrival": "22:00",
+            "duration": "12h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 6000,
+                "2A": 4200,
+                "3A": 3000
+            },
+            "days": "T S S"
+        },
+        {
+            "train_number": "12453",
+            "train_name": "New Delhi – Mumbai Superfast Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "destination": "Mumbai",
+            "destination_alias": [
+                "Mumbai",
+                "BCT",
+                "CSMT"
+            ],
+            "departure": "14:00",
+            "arrival": "04:00",
+            "duration": "14h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3800,
+                "3A": 2600,
+                "SL": 1600
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12551",
+            "train_name": "Chennai – Bengaluru Mail",
+            "source": "Chennai",
+            "source_alias": [
+                "Chennai",
+                "MAS"
+            ],
+            "destination": "Bengaluru",
+            "destination_alias": [
+                "Bengaluru",
+                "SBC",
+                "Bangalore"
+            ],
+            "departure": "08:15",
+            "arrival": "14:45",
+            "duration": "6h 30m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 2600,
+                "3A": 1800,
+                "SL": 1100
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12747",
+            "train_name": "Hyderabad – New Delhi Superfast Express",
+            "source": "Hyderabad",
+            "source_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "departure": "19:00",
+            "arrival": "07:00",
+            "duration": "12h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3700,
+                "3A": 2500,
+                "SL": 1500
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12371",
+            "train_name": "Pune – Bengaluru Superfast Express",
+            "source": "Pune",
+            "source_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "destination": "Bengaluru",
+            "destination_alias": [
+                "Bengaluru",
+                "SBC",
+                "Bangalore"
+            ],
+            "departure": "08:00",
+            "arrival": "14:00",
+            "duration": "6h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3000,
+                "3A": 2000,
+                "SL": 1200
+            },
+            "days": "M T W T F S"
+        },
+        {
+            "train_number": "12409",
+            "train_name": "New Delhi – Kolkata Duronto Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "destination": "Kolkata",
+            "destination_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "departure": "19:00",
+            "arrival": "07:00",
+            "duration": "12h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 6200,
+                "2A": 4400,
+                "3A": 3200
+            },
+            "days": "T S S"
+        },
+        {
+            "train_number": "12982",
+            "train_name": "Mumbai – Hyderabad Express",
+            "source": "Mumbai",
+            "source_alias": [
+                "Mumbai",
+                "BCT",
+                "CSMT"
+            ],
+            "destination": "Hyderabad",
+            "destination_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "departure": "12:00",
+            "arrival": "00:00",
+            "duration": "12h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3200,
+                "3A": 2200,
+                "SL": 1300
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12353",
+            "train_name": "Howrah – New Delhi Superfast Express",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "departure": "06:00",
+            "arrival": "18:00",
+            "duration": "12h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3600,
+                "3A": 2500,
+                "SL": 1400
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12461",
+            "train_name": "Chennai – New Delhi Duronto Express",
+            "source": "Chennai",
+            "source_alias": [
+                "Chennai",
+                "MAS"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "departure": "22:00",
+            "arrival": "10:00",
+            "duration": "12h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 6100,
+                "2A": 4300,
+                "3A": 3100
+            },
+            "days": "T S S"
+        },
+        {
+            "train_number": "12791",
+            "train_name": "Bengaluru – Mumbai Superfast Express",
+            "source": "Bengaluru",
+            "source_alias": [
+                "Bengaluru",
+                "SBC",
+                "Bangalore"
+            ],
+            "destination": "Mumbai",
+            "destination_alias": [
+                "Mumbai",
+                "BCT",
+                "CSMT"
+            ],
+            "departure": "13:00",
+            "arrival": "23:30",
+            "duration": "10h 30m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3700,
+                "3A": 2600,
+                "SL": 1500
+            },
+            "days": "M T W T F"
+        },
+        {
+            "train_number": "12912",
+            "train_name": "Hyderabad – New Delhi Superfast Express",
+            "source": "Hyderabad",
+            "source_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "departure": "18:45",
+            "arrival": "07:30",
+            "duration": "12h 45m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3800,
+                "3A": 2600,
+                "SL": 1600
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12321",
+            "train_name": "Kolkata – Pune Duronto Express",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "destination": "Pune",
+            "destination_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "departure": "18:30",
+            "arrival": "06:30",
+            "duration": "12h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 5800,
+                "2A": 4000,
+                "3A": 2800
+            },
+            "days": "T S S"
+        },
+        {
+            "train_number": "12435",
+            "train_name": "New Delhi – Bengaluru Duronto Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "destination": "Bengaluru",
+            "destination_alias": [
+                "Bengaluru",
+                "SBC",
+                "Bangalore"
+            ],
+            "departure": "16:00",
+            "arrival": "04:00",
+            "duration": "12h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 5900,
+                "2A": 4100,
+                "3A": 2900
+            },
+            "days": "T S S"
+        },
+        {
+            "train_number": "12673",
+            "train_name": "Pune – Hyderabad Rajdhani Express",
+            "source": "Pune",
+            "source_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "destination": "Hyderabad",
+            "destination_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "departure": "17:00",
+            "arrival": "05:00",
+            "duration": "12h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 5800,
+                "2A": 4000,
+                "3A": 2800
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12393",
+            "train_name": "Kolkata – Chennai Superfast Express",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "destination": "Chennai",
+            "destination_alias": [
+                "Chennai",
+                "MAS"
+            ],
+            "departure": "14:00",
+            "arrival": "04:00",
+            "duration": "14h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3700,
+                "3A": 2600,
+                "SL": 1500
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12565",
+            "train_name": "Bengaluru – Pune Express",
+            "source": "Bengaluru",
+            "source_alias": [
+                "Bengaluru",
+                "SBC",
+                "Bangalore"
+            ],
+            "destination": "Pune",
+            "destination_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "departure": "11:00",
+            "arrival": "17:00",
+            "duration": "6h 00m",
+            "class": [
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "3A": 1900,
+                "SL": 1100
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12235",
+            "train_name": "Hyderabad – Kolkata Express",
+            "source": "Hyderabad",
+            "source_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "destination": "Kolkata",
+            "destination_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "departure": "09:30",
+            "arrival": "02:00",
+            "duration": "16h 30m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3800,
+                "3A": 2700,
+                "SL": 1600
+            },
+            "days": "M T W T F"
+        },
+        {
+            "train_number": "12497",
+            "train_name": "New Delhi – Chennai Duronto Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "destination": "Chennai",
+            "destination_alias": [
+                "Chennai",
+                "MAS"
+            ],
+            "departure": "21:00",
+            "arrival": "09:00",
+            "duration": "12h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 6000,
+                "2A": 4200,
+                "3A": 3000
+            },
+            "days": "T S S"
+        },
+        {
+            "train_number": "12725",
+            "train_name": "Mumbai – Bengaluru Superfast Express",
+            "source": "Mumbai",
+            "source_alias": [
+                "Mumbai",
+                "BCT",
+                "CSMT"
+            ],
+            "destination": "Bengaluru",
+            "destination_alias": [
+                "Bengaluru",
+                "SBC",
+                "Bangalore"
+            ],
+            "departure": "08:00",
+            "arrival": "20:30",
+            "duration": "12h 30m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3800,
+                "3A": 2600,
+                "SL": 1500
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12331",
+            "train_name": "Kolkata – Pune Duronto Express",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "destination": "Pune",
+            "destination_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "departure": "19:00",
+            "arrival": "09:00",
+            "duration": "14h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 6100,
+                "2A": 4300,
+                "3A": 3100
+            },
+            "days": "T S S"
+        },
+        {
+            "train_number": "12455",
+            "train_name": "New Delhi – Mumbai Duronto Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "destination": "Mumbai",
+            "destination_alias": [
+                "Mumbai",
+                "BCT",
+                "CSMT"
+            ],
+            "departure": "22:00",
+            "arrival": "12:30",
+            "duration": "14h 30m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 6000,
+                "2A": 4200,
+                "3A": 3000
+            },
+            "days": "T T S"
+        },
+        {
+            "train_number": "12733",
+            "train_name": "Bengaluru – Hyderabad Express",
+            "source": "Bengaluru",
+            "source_alias": [
+                "Bengaluru",
+                "SBC",
+                "Bangalore"
+            ],
+            "destination": "Hyderabad",
+            "destination_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "departure": "07:00",
+            "arrival": "12:00",
+            "duration": "5h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 2800,
+                "3A": 2000,
+                "SL": 1200
+            },
+            "days": "M T W T F S"
+        },
+        {
+            "train_number": "12934",
+            "train_name": "Mumbai – New Delhi Superfast Express",
+            "source": "Mumbai",
+            "source_alias": [
+                "Mumbai",
+                "BCT",
+                "CSMT"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "departure": "21:00",
+            "arrival": "11:00",
+            "duration": "14h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3900,
+                "3A": 2700,
+                "SL": 1600
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12299",
+            "train_name": "Pune – New Delhi Mail",
+            "source": "Pune",
+            "source_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "departure": "22:00",
+            "arrival": "10:30",
+            "duration": "12h 30m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3300,
+                "3A": 2200,
+                "SL": 1300
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12485",
+            "train_name": "Chennai – Hyderabad Superfast Express",
+            "source": "Chennai",
+            "source_alias": [
+                "Chennai",
+                "MAS"
+            ],
+            "destination": "Hyderabad",
+            "destination_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "departure": "14:00",
+            "arrival": "20:00",
+            "duration": "6h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 2800,
+                "3A": 2000,
+                "SL": 1200
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12395",
+            "train_name": "Kolkata – Bengaluru Rajdhani Express",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "destination": "Bengaluru",
+            "destination_alias": [
+                "Bengaluru",
+                "SBC",
+                "Bangalore"
+            ],
+            "departure": "18:00",
+            "arrival": "09:30",
+            "duration": "15h 30m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 5800,
+                "2A": 4000,
+                "3A": 2800
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12535",
+            "train_name": "New Delhi – Hyderabad Mail",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "destination": "Hyderabad",
+            "destination_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "departure": "20:30",
+            "arrival": "09:00",
+            "duration": "12h 30m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3200,
+                "3A": 2300,
+                "SL": 1400
+            },
+            "days": "T T S"
+        },
+        {
+            "train_number": "12617",
+            "train_name": "Pune – Bengaluru Duronto Express",
+            "source": "Pune",
+            "source_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "destination": "Bengaluru",
+            "destination_alias": [
+                "Bengaluru",
+                "SBC",
+                "Bangalore"
+            ],
+            "departure": "05:00",
+            "arrival": "11:00",
+            "duration": "6h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 5600,
+                "2A": 3800,
+                "3A": 2600
+            },
+            "days": "T S S"
+        },
+        {
+            "train_number": "12411",
+            "train_name": "Mumbai – Chennai Mail",
+            "source": "Mumbai",
+            "source_alias": [
+                "Mumbai",
+                "BCT",
+                "CSMT"
+            ],
+            "destination": "Chennai",
+            "destination_alias": [
+                "Chennai",
+                "MAS"
+            ],
+            "departure": "19:00",
+            "arrival": "11:00",
+            "duration": "16h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3800,
+                "3A": 2600,
+                "SL": 1500
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12713",
+            "train_name": "Hyderabad – Bengaluru Superfast Express",
+            "source": "Hyderabad",
+            "source_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "destination": "Bengaluru",
+            "destination_alias": [
+                "Bengaluru",
+                "SBC",
+                "Bangalore"
+            ],
+            "departure": "08:00",
+            "arrival": "13:00",
+            "duration": "5h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 2800,
+                "3A": 2000,
+                "SL": 1200
+            },
+            "days": "M T W T F S"
+        },
+        {
+            "train_number": "12980",
+            "train_name": "Kolkata – New Delhi Superfast Express",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "departure": "08:00",
+            "arrival": "22:00",
+            "duration": "14h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3600,
+                "3A": 2500,
+                "SL": 1400
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12473",
+            "train_name": "Chennai – Hyderabad Duronto Express",
+            "source": "Chennai",
+            "source_alias": [
+                "Chennai",
+                "MAS"
+            ],
+            "destination": "Hyderabad",
+            "destination_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "departure": "06:00",
+            "arrival": "12:00",
+            "duration": "6h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 5600,
+                "2A": 3800,
+                "3A": 2600
+            },
+            "days": "T S S"
+        },
+        {
+            "train_number": "12225",
+            "train_name": "Pune – New Delhi Superfast Express",
+            "source": "Pune",
+            "source_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "departure": "06:00",
+            "arrival": "18:00",
+            "duration": "12h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3700,
+                "3A": 2600,
+                "SL": 1500
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12581",
+            "train_name": "Bengaluru – Kolkata Express",
+            "source": "Bengaluru",
+            "source_alias": [
+                "Bengaluru",
+                "SBC",
+                "Bangalore"
+            ],
+            "destination": "Kolkata",
+            "destination_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "departure": "16:00",
+            "arrival": "04:00",
+            "duration": "12h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3500,
+                "3A": 2400,
+                "SL": 1400
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12417",
+            "train_name": "New Delhi – Pune Rajdhani Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "NDLS"
+            ],
+            "destination": "Pune",
+            "destination_alias": [
+                "Pune",
+                "PNQ"
+            ],
+            "departure": "14:00",
+            "arrival": "02:00",
+            "duration": "12h 00m",
+            "class": [
+                "1A",
+                "2A",
+                "3A"
+            ],
+            "price": {
+                "1A": 5800,
+                "2A": 4000,
+                "3A": 2800
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12377",
+            "train_name": "Hyderabad – Chennai Superfast Express",
+            "source": "Hyderabad",
+            "source_alias": [
+                "Hyderabad",
+                "HYB",
+                "HYD"
+            ],
+            "destination": "Chennai",
+            "destination_alias": [
+                "Chennai",
+                "MAS"
+            ],
+            "departure": "07:30",
+            "arrival": "13:30",
+            "duration": "6h 00m",
+            "class": [
+                "2A",
+                "3A",
+                "SL"
+            ],
+            "price": {
+                "2A": 3000,
+                "3A": 2200,
+                "SL": 1300
+            },
+            "days": "M T W T F S"
+        },
+        {
+            "train_number": "22691",
+            "train_name": "Rajdhani Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "Hazrat Nizamuddin",
+                "NZM"
+            ],
+            "destination": "Bengaluru",
+            "destination_alias": [
+                "Bengaluru",
+                "Yesvantpur",
+                "YPR"
+            ],
+            "departure": "20:30",
+            "arrival": "07:05",
+            "duration": "10h 35m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1600,
+                "3A": 2100,
+                "2A": 3400,
+                "1A": 5100
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "22692",
+            "train_name": "Rajdhani Express",
+            "source": "Bengaluru",
+            "source_alias": [
+                "Bengaluru",
+                "Yesvantpur",
+                "YPR"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "Hazrat Nizamuddin",
+                "NZM"
+            ],
+            "departure": "20:00",
+            "arrival": "06:35",
+            "duration": "10h 35m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1600,
+                "3A": 2100,
+                "2A": 3400,
+                "1A": 5100
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12213",
+            "train_name": "Yuva Express",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "New Delhi",
+                "NDLS"
+            ],
+            "departure": "13:30",
+            "arrival": "08:15",
+            "duration": "18h 45m",
+            "class": [
+                "SL",
+                "3A",
+                "2A"
+            ],
+            "price": {
+                "SL": 900,
+                "3A": 1800,
+                "2A": 2900
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12214",
+            "train_name": "Yuva Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "New Delhi",
+                "NDLS"
+            ],
+            "destination": "Kolkata",
+            "destination_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "departure": "16:25",
+            "arrival": "11:10",
+            "duration": "18h 45m",
+            "class": [
+                "SL",
+                "3A",
+                "2A"
+            ],
+            "price": {
+                "SL": 900,
+                "3A": 1800,
+                "2A": 2900
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12715",
+            "train_name": "Sachkhand Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "Hazrat Nizamuddin",
+                "NZM"
+            ],
+            "destination": "Hyderabad",
+            "destination_alias": [
+                "Hyderabad",
+                "Secunderabad",
+                "SC"
+            ],
+            "departure": "11:30",
+            "arrival": "07:20",
+            "duration": "19h 50m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1100,
+                "3A": 2000,
+                "2A": 3200,
+                "1A": 4800
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12716",
+            "train_name": "Sachkhand Express",
+            "source": "Hyderabad",
+            "source_alias": [
+                "Hyderabad",
+                "Secunderabad",
+                "SC"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "Hazrat Nizamuddin",
+                "NZM"
+            ],
+            "departure": "15:45",
+            "arrival": "11:35",
+            "duration": "19h 50m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1100,
+                "3A": 2000,
+                "2A": 3200,
+                "1A": 4800
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12723",
+            "train_name": "Telangana Express",
+            "source": "Hyderabad",
+            "source_alias": [
+                "Hyderabad",
+                "Secunderabad",
+                "SC"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "Hazrat Nizamuddin",
+                "NZM"
+            ],
+            "departure": "17:50",
+            "arrival": "06:50",
+            "duration": "13h 00m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1050,
+                "3A": 1950,
+                "2A": 3150,
+                "1A": 4750
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12724",
+            "train_name": "Telangana Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "Hazrat Nizamuddin",
+                "NZM"
+            ],
+            "destination": "Hyderabad",
+            "destination_alias": [
+                "Hyderabad",
+                "Secunderabad",
+                "SC"
+            ],
+            "departure": "20:20",
+            "arrival": "09:20",
+            "duration": "13h 00m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1050,
+                "3A": 1950,
+                "2A": 3150,
+                "1A": 4750
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12615",
+            "train_name": "Grand Trunk Express",
+            "source": "Chennai",
+            "source_alias": [
+                "Chennai",
+                "Chennai Central",
+                "MAS"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "New Delhi",
+                "NDLS"
+            ],
+            "departure": "18:30",
+            "arrival": "06:45",
+            "duration": "12h 15m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1000,
+                "3A": 1900,
+                "2A": 3100,
+                "1A": 4700
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12618",
+            "train_name": "Mangala Lakshadweep Express",
+            "source": "Bengaluru",
+            "source_alias": [
+                "Bengaluru",
+                "Yesvantpur",
+                "YPR"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "Hazrat Nizamuddin",
+                "NZM"
+            ],
+            "departure": "21:05",
+            "arrival": "12:10",
+            "duration": "15h 05m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1050,
+                "3A": 1950,
+                "2A": 3150,
+                "1A": 4750
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12655",
+            "train_name": "Navjeevan Express",
+            "source": "Ahmedabad",
+            "source_alias": [
+                "Ahmedabad",
+                "ADI"
+            ],
+            "destination": "Chennai",
+            "destination_alias": [
+                "Chennai",
+                "Chennai Central",
+                "MAS"
+            ],
+            "departure": "18:15",
+            "arrival": "04:30",
+            "duration": "10h 15m",
+            "class": [
+                "SL",
+                "3A",
+                "2A"
+            ],
+            "price": {
+                "SL": 900,
+                "3A": 1700,
+                "2A": 2700
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12656",
+            "train_name": "Navjeevan Express",
+            "source": "Chennai",
+            "source_alias": [
+                "Chennai",
+                "Chennai Central",
+                "MAS"
+            ],
+            "destination": "Ahmedabad",
+            "destination_alias": [
+                "Ahmedabad",
+                "ADI"
+            ],
+            "departure": "19:00",
+            "arrival": "05:15",
+            "duration": "10h 15m",
+            "class": [
+                "SL",
+                "3A",
+                "2A"
+            ],
+            "price": {
+                "SL": 900,
+                "3A": 1700,
+                "2A": 2700
+            },
+            "days": "T T F S"
+        },
+        {
+            "train_number": "12861",
+            "train_name": "Link Express",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "destination": "Bengaluru",
+            "destination_alias": [
+                "Bengaluru",
+                "KSR Bengaluru",
+                "SBC"
+            ],
+            "departure": "21:10",
+            "arrival": "08:30",
+            "duration": "11h 20m",
+            "class": [
+                "SL",
+                "3A",
+                "2A"
+            ],
+            "price": {
+                "SL": 950,
+                "3A": 1800,
+                "2A": 2900
+            },
+            "days": "M T W T F S"
+        },
+        {
+            "train_number": "12862",
+            "train_name": "Link Express",
+            "source": "Bengaluru",
+            "source_alias": [
+                "Bengaluru",
+                "KSR Bengaluru",
+                "SBC"
+            ],
+            "destination": "Kolkata",
+            "destination_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "departure": "06:15",
+            "arrival": "17:35",
+            "duration": "11h 20m",
+            "class": [
+                "SL",
+                "3A",
+                "2A"
+            ],
+            "price": {
+                "SL": 950,
+                "3A": 1800,
+                "2A": 2900
+            },
+            "days": "M T W T F S"
+        },
+        {
+            "train_number": "12429",
+            "train_name": "Duronto Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "New Delhi",
+                "NDLS"
+            ],
+            "destination": "Ahmedabad",
+            "destination_alias": [
+                "Ahmedabad",
+                "ADI"
+            ],
+            "departure": "22:30",
+            "arrival": "10:15",
+            "duration": "11h 45m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1050,
+                "3A": 1950,
+                "2A": 3200,
+                "1A": 4900
+            },
+            "days": "M T W T F"
+        },
+        {
+            "train_number": "12430",
+            "train_name": "Duronto Express",
+            "source": "Ahmedabad",
+            "source_alias": [
+                "Ahmedabad",
+                "ADI"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "New Delhi",
+                "NDLS"
+            ],
+            "departure": "17:00",
+            "arrival": "04:55",
+            "duration": "11h 55m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1050,
+                "3A": 1950,
+                "2A": 3200,
+                "1A": 4900
+            },
+            "days": "M T W T F"
+        },
+        {
+            "train_number": "12259",
+            "train_name": "Duronto Express",
+            "source": "Mumbai",
+            "source_alias": [
+                "Mumbai",
+                "Lokmanya Tilak",
+                "LTT"
+            ],
+            "destination": "Kolkata",
+            "destination_alias": [
+                "Kolkata",
+                "Sealdah",
+                "SDAH"
+            ],
+            "departure": "13:20",
+            "arrival": "10:30",
+            "duration": "21h 10m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1200,
+                "3A": 2100,
+                "2A": 3400,
+                "1A": 5300
+            },
+            "days": "M W F"
+        },
+        {
+            "train_number": "12260",
+            "train_name": "Duronto Express",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Sealdah",
+                "SDAH"
+            ],
+            "destination": "Mumbai",
+            "destination_alias": [
+                "Mumbai",
+                "Lokmanya Tilak",
+                "LTT"
+            ],
+            "departure": "09:50",
+            "arrival": "07:10",
+            "duration": "21h 20m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1200,
+                "3A": 2100,
+                "2A": 3400,
+                "1A": 5300
+            },
+            "days": "T T S"
+        },
+        {
+            "train_number": "12219",
+            "train_name": "Secunderabad Duronto Express",
+            "source": "Hyderabad",
+            "source_alias": [
+                "Hyderabad",
+                "Secunderabad",
+                "SC"
+            ],
+            "destination": "Mumbai",
+            "destination_alias": [
+                "Mumbai",
+                "Lokmanya Tilak",
+                "LTT"
+            ],
+            "departure": "07:30",
+            "arrival": "21:35",
+            "duration": "14h 05m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1000,
+                "3A": 1900,
+                "2A": 3100,
+                "1A": 4700
+            },
+            "days": "M T W T F S"
+        },
+        {
+            "train_number": "12220",
+            "train_name": "Lokmanya Tilak Duronto Express",
+            "source": "Mumbai",
+            "source_alias": [
+                "Mumbai",
+                "Lokmanya Tilak",
+                "LTT"
+            ],
+            "destination": "Hyderabad",
+            "destination_alias": [
+                "Hyderabad",
+                "Secunderabad",
+                "SC"
+            ],
+            "departure": "07:45",
+            "arrival": "21:40",
+            "duration": "13h 55m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1000,
+                "3A": 1900,
+                "2A": 3100,
+                "1A": 4700
+            },
+            "days": "M T W T F S"
+        },
+        {
+            "train_number": "12028",
+            "train_name": "Bengaluru Shatabdi Express",
+            "source": "Bengaluru",
+            "source_alias": [
+                "Bengaluru",
+                "Yesvantpur",
+                "SBC"
+            ],
+            "destination": "Chennai",
+            "destination_alias": [
+                "Chennai",
+                "Chennai Central",
+                "MAS"
+            ],
+            "departure": "16:00",
+            "arrival": "21:00",
+            "duration": "5h 00m",
+            "class": [
+                "CC",
+                "EC"
+            ],
+            "price": {
+                "CC": 800,
+                "EC": 1600
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12956",
+            "train_name": "Mumbai Superfast Express",
+            "source": "Mumbai",
+            "source_alias": [
+                "Mumbai",
+                "Bandra Terminus",
+                "BCT"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "New Delhi",
+                "NDLS"
+            ],
+            "departure": "18:00",
+            "arrival": "11:30",
+            "duration": "17h 30m",
+            "class": [
+                "SL",
+                "3A",
+                "2A"
+            ],
+            "price": {
+                "SL": 900,
+                "3A": 1800,
+                "2A": 2800
+            },
+            "days": "M T W T F S"
+        },
+        {
+            "train_number": "12243",
+            "train_name": "Chennai Shatabdi Express",
+            "source": "Chennai",
+            "source_alias": [
+                "Chennai",
+                "Chennai Central",
+                "MAS"
+            ],
+            "destination": "Hyderabad",
+            "destination_alias": [
+                "Hyderabad",
+                "Secunderabad",
+                "SC"
+            ],
+            "departure": "07:00",
+            "arrival": "13:40",
+            "duration": "6h 40m",
+            "class": [
+                "CC",
+                "EC"
+            ],
+            "price": {
+                "CC": 1200,
+                "EC": 2100
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12244",
+            "train_name": "Hyderabad Shatabdi Express",
+            "source": "Hyderabad",
+            "source_alias": [
+                "Hyderabad",
+                "Secunderabad",
+                "SC"
+            ],
+            "destination": "Chennai",
+            "destination_alias": [
+                "Chennai",
+                "Chennai Central",
+                "MAS"
+            ],
+            "departure": "16:15",
+            "arrival": "22:55",
+            "duration": "6h 40m",
+            "class": [
+                "CC",
+                "EC"
+            ],
+            "price": {
+                "CC": 1200,
+                "EC": 2100
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12393",
+            "train_name": "Sampark Kranti Express",
+            "source": "Pune",
+            "source_alias": [
+                "Pune",
+                "PUNE"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "New Delhi",
+                "NDLS"
+            ],
+            "departure": "17:20",
+            "arrival": "05:30",
+            "duration": "12h 10m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1100,
+                "3A": 1900,
+                "2A": 3100,
+                "1A": 4500
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12621",
+            "train_name": "Tamil Nadu Express",
+            "source": "Bengaluru",
+            "source_alias": [
+                "Bengaluru",
+                "KSR Bengaluru",
+                "SBC"
+            ],
+            "destination": "Mumbai",
+            "destination_alias": [
+                "Mumbai",
+                "Dadar",
+                "DR"
+            ],
+            "departure": "08:00",
+            "arrival": "18:20",
+            "duration": "10h 20m",
+            "class": [
+                "SL",
+                "3A",
+                "2A"
+            ],
+            "price": {
+                "SL": 800,
+                "3A": 1600,
+                "2A": 2500
+            },
+            "days": "M T W T F"
+        },
+        {
+            "train_number": "12779",
+            "train_name": "Godan Express",
+            "source": "Hyderabad",
+            "source_alias": [
+                "Hyderabad",
+                "Kacheguda",
+                "KCG"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "New Delhi",
+                "NDLS"
+            ],
+            "departure": "15:10",
+            "arrival": "05:45",
+            "duration": "14h 35m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1100,
+                "3A": 2000,
+                "2A": 3200,
+                "1A": 4700
+            },
+            "days": "M W F S"
+        },
+        {
+            "train_number": "12801",
+            "train_name": "Purushottam Express",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "destination": "Mumbai",
+            "destination_alias": [
+                "Mumbai",
+                "Lokmanya Tilak",
+                "LTT"
+            ],
+            "departure": "10:20",
+            "arrival": "06:30",
+            "duration": "20h 10m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1100,
+                "3A": 2000,
+                "2A": 3400,
+                "1A": 5200
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12802",
+            "train_name": "Purushottam Express",
+            "source": "Mumbai",
+            "source_alias": [
+                "Mumbai",
+                "Lokmanya Tilak",
+                "LTT"
+            ],
+            "destination": "Kolkata",
+            "destination_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "departure": "12:30",
+            "arrival": "08:40",
+            "duration": "20h 10m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1100,
+                "3A": 2000,
+                "2A": 3400,
+                "1A": 5200
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12911",
+            "train_name": "Superfast Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "New Delhi",
+                "NDLS"
+            ],
+            "destination": "Chennai",
+            "destination_alias": [
+                "Chennai",
+                "Chennai Central",
+                "MAS"
+            ],
+            "departure": "21:00",
+            "arrival": "11:15",
+            "duration": "14h 15m",
+            "class": [
+                "SL",
+                "3A",
+                "2A"
+            ],
+            "price": {
+                "SL": 1000,
+                "3A": 1900,
+                "2A": 3100
+            },
+            "days": "M T W F S"
+        },
+        {
+            "train_number": "12137",
+            "train_name": "Punjab Mail",
+            "source": "Mumbai",
+            "source_alias": [
+                "Mumbai",
+                "CSMT",
+                "Chhatrapati Shivaji Maharaj Terminus"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "New Delhi",
+                "NDLS"
+            ],
+            "departure": "20:05",
+            "arrival": "14:50",
+            "duration": "18h 45m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 950,
+                "3A": 1850,
+                "2A": 3000,
+                "1A": 4800
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12138",
+            "train_name": "Punjab Mail",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "New Delhi",
+                "NDLS"
+            ],
+            "destination": "Mumbai",
+            "destination_alias": [
+                "Mumbai",
+                "CSMT",
+                "Chhatrapati Shivaji Maharaj Terminus"
+            ],
+            "departure": "18:20",
+            "arrival": "13:20",
+            "duration": "19h 00m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 950,
+                "3A": 1850,
+                "2A": 3000,
+                "1A": 4800
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12617",
+            "train_name": "Mangala Lakshadweep Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "Hazrat Nizamuddin",
+                "NZM"
+            ],
+            "destination": "Bengaluru",
+            "destination_alias": [
+                "Bengaluru",
+                "Yesvantpur",
+                "YPR"
+            ],
+            "departure": "15:05",
+            "arrival": "06:00",
+            "duration": "14h 55m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1050,
+                "3A": 1950,
+                "2A": 3150,
+                "1A": 4750
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12302",
+            "train_name": "New Delhi Rajdhani Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "New Delhi",
+                "NDLS"
+            ],
+            "destination": "Kolkata",
+            "destination_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "departure": "16:35",
+            "arrival": "09:55",
+            "duration": "17h 20m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1500,
+                "3A": 2000,
+                "2A": 3300,
+                "1A": 5000
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12311",
+            "train_name": "Sealdah Rajdhani Express",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Sealdah",
+                "SDAH"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "New Delhi",
+                "NDLS"
+            ],
+            "departure": "17:05",
+            "arrival": "10:20",
+            "duration": "17h 15m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1550,
+                "3A": 2050,
+                "2A": 3350,
+                "1A": 5050
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12312",
+            "train_name": "New Delhi Rajdhani Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "New Delhi",
+                "NDLS"
+            ],
+            "destination": "Kolkata",
+            "destination_alias": [
+                "Kolkata",
+                "Sealdah",
+                "SDAH"
+            ],
+            "departure": "16:55",
+            "arrival": "10:15",
+            "duration": "17h 20m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1550,
+                "3A": 2050,
+                "2A": 3350,
+                "1A": 5050
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12951",
+            "train_name": "Mumbai Rajdhani Express",
+            "source": "Mumbai",
+            "source_alias": [
+                "Mumbai",
+                "Mumbai Central",
+                "MMCT"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "New Delhi",
+                "NDLS"
+            ],
+            "departure": "16:25",
+            "arrival": "08:35",
+            "duration": "16h 10m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1700,
+                "3A": 2200,
+                "2A": 3500,
+                "1A": 5300
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12952",
+            "train_name": "New Delhi Rajdhani Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "New Delhi",
+                "NDLS"
+            ],
+            "destination": "Mumbai",
+            "destination_alias": [
+                "Mumbai",
+                "Mumbai Central",
+                "MMCT"
+            ],
+            "departure": "16:30",
+            "arrival": "08:25",
+            "duration": "15h 55m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1700,
+                "3A": 2200,
+                "2A": 3500,
+                "1A": 5300
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12009",
+            "train_name": "Mumbai Shatabdi Express",
+            "source": "Mumbai",
+            "source_alias": [
+                "Mumbai",
+                "Mumbai Central",
+                "MMCT"
+            ],
+            "destination": "Ahmedabad",
+            "destination_alias": [
+                "Ahmedabad",
+                "ADI"
+            ],
+            "departure": "06:25",
+            "arrival": "13:00",
+            "duration": "6h 35m",
+            "class": [
+                "CC",
+                "EC"
+            ],
+            "price": {
+                "CC": 950,
+                "EC": 1900
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12010",
+            "train_name": "Ahmedabad Shatabdi Express",
+            "source": "Ahmedabad",
+            "source_alias": [
+                "Ahmedabad",
+                "ADI"
+            ],
+            "destination": "Mumbai",
+            "destination_alias": [
+                "Mumbai",
+                "Mumbai Central",
+                "MMCT"
+            ],
+            "departure": "14:30",
+            "arrival": "21:10",
+            "duration": "6h 40m",
+            "class": [
+                "CC",
+                "EC"
+            ],
+            "price": {
+                "CC": 950,
+                "EC": 1900
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12551",
+            "train_name": "Ypr Vande Bharat Express",
+            "source": "Bengaluru",
+            "source_alias": [
+                "Bengaluru",
+                "Yesvantpur",
+                "YPR"
+            ],
+            "destination": "Chennai",
+            "destination_alias": [
+                "Chennai",
+                "Chennai Central",
+                "MAS"
+            ],
+            "departure": "06:00",
+            "arrival": "11:45",
+            "duration": "5h 45m",
+            "class": [
+                "CC",
+                "EC"
+            ],
+            "price": {
+                "CC": 1500,
+                "EC": 2800
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12552",
+            "train_name": "Mas Vande Bharat Express",
+            "source": "Chennai",
+            "source_alias": [
+                "Chennai",
+                "Chennai Central",
+                "MAS"
+            ],
+            "destination": "Bengaluru",
+            "destination_alias": [
+                "Bengaluru",
+                "Yesvantpur",
+                "YPR"
+            ],
+            "departure": "15:00",
+            "arrival": "20:45",
+            "duration": "5h 45m",
+            "class": [
+                "CC",
+                "EC"
+            ],
+            "price": {
+                "CC": 1500,
+                "EC": 2800
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12497",
+            "train_name": "Shane Punjab Superfast Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "New Delhi",
+                "NDLS"
+            ],
+            "destination": "Ahmedabad",
+            "destination_alias": [
+                "Ahmedabad",
+                "ADI"
+            ],
+            "departure": "18:55",
+            "arrival": "08:10",
+            "duration": "13h 15m",
+            "class": [
+                "SL",
+                "3A",
+                "2A"
+            ],
+            "price": {
+                "SL": 950,
+                "3A": 1850,
+                "2A": 3000
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12498",
+            "train_name": "Shane Punjab Superfast Express",
+            "source": "Ahmedabad",
+            "source_alias": [
+                "Ahmedabad",
+                "ADI"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "New Delhi",
+                "NDLS"
+            ],
+            "departure": "21:15",
+            "arrival": "10:30",
+            "duration": "13h 15m",
+            "class": [
+                "SL",
+                "3A",
+                "2A"
+            ],
+            "price": {
+                "SL": 950,
+                "3A": 1850,
+                "2A": 3000
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12707",
+            "train_name": "Andhra Pradesh Sampark Kranti Express",
+            "source": "Hyderabad",
+            "source_alias": [
+                "Hyderabad",
+                "Secunderabad",
+                "SC"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "Hazrat Nizamuddin",
+                "NZM"
+            ],
+            "departure": "06:50",
+            "arrival": "06:35",
+            "duration": "23h 45m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1100,
+                "3A": 2000,
+                "2A": 3250,
+                "1A": 4900
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12708",
+            "train_name": "Andhra Pradesh Sampark Kranti Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "Hazrat Nizamuddin",
+                "NZM"
+            ],
+            "destination": "Hyderabad",
+            "destination_alias": [
+                "Hyderabad",
+                "Secunderabad",
+                "SC"
+            ],
+            "departure": "22:10",
+            "arrival": "21:55",
+            "duration": "23h 45m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1100,
+                "3A": 2000,
+                "2A": 3250,
+                "1A": 4900
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12295",
+            "train_name": "Sanghamitra Express",
+            "source": "Bengaluru",
+            "source_alias": [
+                "Bengaluru",
+                "KSR Bengaluru",
+                "SBC"
+            ],
+            "destination": "Kolkata",
+            "destination_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "departure": "11:30",
+            "arrival": "18:30",
+            "duration": "31h 00m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1200,
+                "3A": 2150,
+                "2A": 3500,
+                "1A": 5300
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12296",
+            "train_name": "Sanghamitra Express",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "destination": "Bengaluru",
+            "destination_alias": [
+                "Bengaluru",
+                "KSR Bengaluru",
+                "SBC"
+            ],
+            "departure": "20:55",
+            "arrival": "03:55",
+            "duration": "31h 00m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1200,
+                "3A": 2150,
+                "2A": 3500,
+                "1A": 5300
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12239",
+            "train_name": "Begampura Express",
+            "source": "Pune",
+            "source_alias": [
+                "Pune",
+                "PUNE"
+            ],
+            "destination": "Kolkata",
+            "destination_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "departure": "05:40",
+            "arrival": "16:20",
+            "duration": "34h 40m",
+            "class": [
+                "SL",
+                "3A",
+                "2A"
+            ],
+            "price": {
+                "SL": 1150,
+                "3A": 2050,
+                "2A": 3400
+            },
+            "days": "T F S"
+        },
+        {
+            "train_number": "12240",
+            "train_name": "Begampura Express",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "destination": "Pune",
+            "destination_alias": [
+                "Pune",
+                "PUNE"
+            ],
+            "departure": "14:10",
+            "arrival": "00:50",
+            "duration": "34h 40m",
+            "class": [
+                "SL",
+                "3A",
+                "2A"
+            ],
+            "price": {
+                "SL": 1150,
+                "3A": 2050,
+                "2A": 3400
+            },
+            "days": "W F S"
+        },
+        {
+            "train_number": "12841",
+            "train_name": "Coromandel Express",
+            "source": "Chennai",
+            "source_alias": [
+                "Chennai",
+                "Chennai Central",
+                "MAS"
+            ],
+            "destination": "Kolkata",
+            "destination_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "departure": "08:40",
+            "arrival": "11:05",
+            "duration": "26h 25m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1100,
+                "3A": 2000,
+                "2A": 3300,
+                "1A": 5000
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12842",
+            "train_name": "Coromandel Express",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "destination": "Chennai",
+            "destination_alias": [
+                "Chennai",
+                "Chennai Central",
+                "MAS"
+            ],
+            "departure": "14:45",
+            "arrival": "17:10",
+            "duration": "26h 25m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1100,
+                "3A": 2000,
+                "2A": 3300,
+                "1A": 5000
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12217",
+            "train_name": "Sampoorna Kranti Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "Anand Vihar",
+                "ANVT"
+            ],
+            "destination": "Pune",
+            "destination_alias": [
+                "Pune",
+                "PUNE"
+            ],
+            "departure": "18:30",
+            "arrival": "23:00",
+            "duration": "28h 30m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1050,
+                "3A": 1950,
+                "2A": 3200,
+                "1A": 4850
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12218",
+            "train_name": "Kerla Sampoorna Kranti Express",
+            "source": "Pune",
+            "source_alias": [
+                "Pune",
+                "PUNE"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "Anand Vihar",
+                "ANVT"
+            ],
+            "departure": "12:40",
+            "arrival": "17:10",
+            "duration": "28h 30m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1050,
+                "3A": 1950,
+                "2A": 3200,
+                "1A": 4850
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12229",
+            "train_name": "Lucknow Mail",
+            "source": "Mumbai",
+            "source_alias": [
+                "Mumbai",
+                "Lokmanya Tilak",
+                "LTT"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "New Delhi",
+                "NDLS"
+            ],
+            "departure": "20:55",
+            "arrival": "18:15",
+            "duration": "21h 20m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1000,
+                "3A": 1900,
+                "2A": 3100,
+                "1A": 4700
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12230",
+            "train_name": "Lucknow Mail",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "New Delhi",
+                "NDLS"
+            ],
+            "destination": "Mumbai",
+            "destination_alias": [
+                "Mumbai",
+                "Lokmanya Tilak",
+                "LTT"
+            ],
+            "departure": "23:20",
+            "arrival": "20:40",
+            "duration": "21h 20m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1000,
+                "3A": 1900,
+                "2A": 3100,
+                "1A": 4700
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12629",
+            "train_name": "Karnataka Sampark Kranti Express",
+            "source": "Bengaluru",
+            "source_alias": [
+                "Bengaluru",
+                "Yesvantpur",
+                "YPR"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "Hazrat Nizamuddin",
+                "NZM"
+            ],
+            "departure": "12:15",
+            "arrival": "17:45",
+            "duration": "29h 30m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1100,
+                "3A": 2000,
+                "2A": 3300,
+                "1A": 4950
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12630",
+            "train_name": "Karnataka Sampark Kranti Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "Hazrat Nizamuddin",
+                "NZM"
+            ],
+            "destination": "Bengaluru",
+            "destination_alias": [
+                "Bengaluru",
+                "Yesvantpur",
+                "YPR"
+            ],
+            "departure": "22:50",
+            "arrival": "04:20",
+            "duration": "29h 30m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1100,
+                "3A": 2000,
+                "2A": 3300,
+                "1A": 4950
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12723",
+            "train_name": "Hyderabad Express",
+            "source": "Mumbai",
+            "source_alias": [
+                "Mumbai",
+                "CSMT",
+                "Chhatrapati Shivaji Maharaj Terminus"
+            ],
+            "destination": "Hyderabad",
+            "destination_alias": [
+                "Hyderabad",
+                "Kacheguda",
+                "KCG"
+            ],
+            "departure": "21:40",
+            "arrival": "10:55",
+            "duration": "13h 15m",
+            "class": [
+                "SL",
+                "3A",
+                "2A"
+            ],
+            "price": {
+                "SL": 900,
+                "3A": 1750,
+                "2A": 2850
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12724",
+            "train_name": "Hyderabad Express",
+            "source": "Hyderabad",
+            "source_alias": [
+                "Hyderabad",
+                "Kacheguda",
+                "KCG"
+            ],
+            "destination": "Mumbai",
+            "destination_alias": [
+                "Mumbai",
+                "CSMT",
+                "Chhatrapati Shivaji Maharaj Terminus"
+            ],
+            "departure": "17:35",
+            "arrival": "06:50",
+            "duration": "13h 15m",
+            "class": [
+                "SL",
+                "3A",
+                "2A"
+            ],
+            "price": {
+                "SL": 900,
+                "3A": 1750,
+                "2A": 2850
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12453",
+            "train_name": "Rajdhani Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "New Delhi",
+                "NDLS"
+            ],
+            "destination": "Ahmedabad",
+            "destination_alias": [
+                "Ahmedabad",
+                "ADI"
+            ],
+            "departure": "19:15",
+            "arrival": "07:35",
+            "duration": "12h 20m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1600,
+                "3A": 2100,
+                "2A": 3400,
+                "1A": 5100
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12454",
+            "train_name": "Rajdhani Express",
+            "source": "Ahmedabad",
+            "source_alias": [
+                "Ahmedabad",
+                "ADI"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "New Delhi",
+                "NDLS"
+            ],
+            "departure": "18:25",
+            "arrival": "06:45",
+            "duration": "12h 20m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1600,
+                "3A": 2100,
+                "2A": 3400,
+                "1A": 5100
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12305",
+            "train_name": "Kolkata Howrah Rajdhani Express",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "New Delhi",
+                "NDLS"
+            ],
+            "departure": "17:00",
+            "arrival": "09:55",
+            "duration": "16h 55m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1550,
+                "3A": 2050,
+                "2A": 3350,
+                "1A": 5050
+            },
+            "days": "M W F"
+        },
+        {
+            "train_number": "12306",
+            "train_name": "New Delhi Rajdhani Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "New Delhi",
+                "NDLS"
+            ],
+            "destination": "Kolkata",
+            "destination_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "departure": "16:55",
+            "arrival": "09:50",
+            "duration": "16h 55m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1550,
+                "3A": 2050,
+                "2A": 3350,
+                "1A": 5050
+            },
+            "days": "T T S"
+        },
+        {
+            "train_number": "18477",
+            "train_name": "Utkal Express",
+            "source": "Pune",
+            "source_alias": [
+                "Pune",
+                "PUNE"
+            ],
+            "destination": "Kolkata",
+            "destination_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "departure": "06:15",
+            "arrival": "12:10",
+            "duration": "29h 55m",
+            "class": [
+                "SL",
+                "3A",
+                "2A"
+            ],
+            "price": {
+                "SL": 1000,
+                "3A": 1850,
+                "2A": 3050
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "18478",
+            "train_name": "Utkal Express",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "destination": "Pune",
+            "destination_alias": [
+                "Pune",
+                "PUNE"
+            ],
+            "departure": "11:30",
+            "arrival": "17:25",
+            "duration": "29h 55m",
+            "class": [
+                "SL",
+                "3A",
+                "2A"
+            ],
+            "price": {
+                "SL": 1000,
+                "3A": 1850,
+                "2A": 3050
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12835",
+            "train_name": "Hatia Yesvantpur Express",
+            "source": "Bengaluru",
+            "source_alias": [
+                "Bengaluru",
+                "Yesvantpur",
+                "YPR"
+            ],
+            "destination": "Kolkata",
+            "destination_alias": [
+                "Kolkata",
+                "Shalimar",
+                "SHM"
+            ],
+            "departure": "22:00",
+            "arrival": "04:30",
+            "duration": "30h 30m",
+            "class": [
+                "SL",
+                "3A",
+                "2A"
+            ],
+            "price": {
+                "SL": 1100,
+                "3A": 2000,
+                "2A": 3300
+            },
+            "days": "W F"
+        },
+        {
+            "train_number": "12836",
+            "train_name": "Yesvantpur Hatia Express",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Shalimar",
+                "SHM"
+            ],
+            "destination": "Bengaluru",
+            "destination_alias": [
+                "Bengaluru",
+                "Yesvantpur",
+                "YPR"
+            ],
+            "departure": "16:40",
+            "arrival": "23:10",
+            "duration": "30h 30m",
+            "class": [
+                "SL",
+                "3A",
+                "2A"
+            ],
+            "price": {
+                "SL": 1100,
+                "3A": 2000,
+                "2A": 3300
+            },
+            "days": "T S"
+        },
+        {
+            "train_number": "12741",
+            "train_name": "Vasco Da Gama Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "Hazrat Nizamuddin",
+                "NZM"
+            ],
+            "destination": "Mumbai",
+            "destination_alias": [
+                "Mumbai",
+                "Lokmanya Tilak",
+                "LTT"
+            ],
+            "departure": "11:05",
+            "arrival": "12:55",
+            "duration": "25h 50m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1050,
+                "3A": 1950,
+                "2A": 3200,
+                "1A": 4850
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12322",
+            "train_name": "Howrah Mail",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "destination": "Mumbai",
+            "destination_alias": [
+                "Mumbai",
+                "CSMT",
+                "Chhatrapati Shivaji Maharaj Terminus"
+            ],
+            "departure": "22:20",
+            "arrival": "14:25",
+            "duration": "16h 05m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1100,
+                "3A": 2000,
+                "2A": 3300,
+                "1A": 5000
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12049",
+            "train_name": "Gatimaan Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "Hazrat Nizamuddin",
+                "NZM"
+            ],
+            "destination": "Ahmedabad",
+            "destination_alias": [
+                "Ahmedabad",
+                "ADI"
+            ],
+            "departure": "08:10",
+            "arrival": "17:15",
+            "duration": "9h 05m",
+            "class": [
+                "CC",
+                "EC"
+            ],
+            "price": {
+                "CC": 1400,
+                "EC": 2600
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12050",
+            "train_name": "Gatimaan Express",
+            "source": "Ahmedabad",
+            "source_alias": [
+                "Ahmedabad",
+                "ADI"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "Hazrat Nizamuddin",
+                "NZM"
+            ],
+            "departure": "06:40",
+            "arrival": "15:45",
+            "duration": "9h 05m",
+            "class": [
+                "CC",
+                "EC"
+            ],
+            "price": {
+                "CC": 1400,
+                "EC": 2600
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12563",
+            "train_name": "Karnataka Express",
+            "source": "Bengaluru",
+            "source_alias": [
+                "Bengaluru",
+                "KSR Bengaluru",
+                "SBC"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "Hazrat Nizamuddin",
+                "NZM"
+            ],
+            "departure": "19:40",
+            "arrival": "08:05",
+            "duration": "12h 25m",
+            "class": [
+                "SL",
+                "3A",
+                "2A"
+            ],
+            "price": {
+                "SL": 1050,
+                "3A": 1950,
+                "2A": 3150
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12564",
+            "train_name": "Karnataka Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "Hazrat Nizamuddin",
+                "NZM"
+            ],
+            "destination": "Bengaluru",
+            "destination_alias": [
+                "Bengaluru",
+                "KSR Bengaluru",
+                "SBC"
+            ],
+            "departure": "08:50",
+            "arrival": "21:15",
+            "duration": "12h 25m",
+            "class": [
+                "SL",
+                "3A",
+                "2A"
+            ],
+            "price": {
+                "SL": 1050,
+                "3A": 1950,
+                "2A": 3150
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12625",
+            "train_name": "Kerala Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "New Delhi",
+                "NDLS"
+            ],
+            "destination": "Chennai",
+            "destination_alias": [
+                "Chennai",
+                "Chennai Central",
+                "MAS"
+            ],
+            "departure": "11:00",
+            "arrival": "16:45",
+            "duration": "29h 45m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1150,
+                "3A": 2050,
+                "2A": 3300,
+                "1A": 5000
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12626",
+            "train_name": "Kerala Express",
+            "source": "Chennai",
+            "source_alias": [
+                "Chennai",
+                "Chennai Central",
+                "MAS"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "New Delhi",
+                "NDLS"
+            ],
+            "departure": "23:30",
+            "arrival": "05:15",
+            "duration": "29h 45m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1150,
+                "3A": 2050,
+                "2A": 3300,
+                "1A": 5000
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12869",
+            "train_name": "Csmt Howrah Superfast Express",
+            "source": "Mumbai",
+            "source_alias": [
+                "Mumbai",
+                "CSMT",
+                "Chhatrapati Shivaji Maharaj Terminus"
+            ],
+            "destination": "Kolkata",
+            "destination_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "departure": "06:25",
+            "arrival": "08:55",
+            "duration": "26h 30m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1150,
+                "3A": 2100,
+                "2A": 3450,
+                "1A": 5250
+            },
+            "days": "W F S"
+        },
+        {
+            "train_number": "12870",
+            "train_name": "Howrah Csmt Superfast Express",
+            "source": "Kolkata",
+            "source_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "destination": "Mumbai",
+            "destination_alias": [
+                "Mumbai",
+                "CSMT",
+                "Chhatrapati Shivaji Maharaj Terminus"
+            ],
+            "departure": "18:50",
+            "arrival": "21:20",
+            "duration": "26h 30m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1150,
+                "3A": 2100,
+                "2A": 3450,
+                "1A": 5250
+            },
+            "days": "M W F"
+        },
+        {
+            "train_number": "12433",
+            "train_name": "Hazrat Nizamuddin Rajdhani Express",
+            "source": "Delhi",
+            "source_alias": [
+                "Delhi",
+                "Hazrat Nizamuddin",
+                "NZM"
+            ],
+            "destination": "Chennai",
+            "destination_alias": [
+                "Chennai",
+                "Chennai Central",
+                "MAS"
+            ],
+            "departure": "16:00",
+            "arrival": "23:15",
+            "duration": "31h 15m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1650,
+                "3A": 2150,
+                "2A": 3450,
+                "1A": 5200
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12434",
+            "train_name": "Chennai Rajdhani Express",
+            "source": "Chennai",
+            "source_alias": [
+                "Chennai",
+                "Chennai Central",
+                "MAS"
+            ],
+            "destination": "Delhi",
+            "destination_alias": [
+                "Delhi",
+                "Hazrat Nizamuddin",
+                "NZM"
+            ],
+            "departure": "15:50",
+            "arrival": "23:05",
+            "duration": "31h 15m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1650,
+                "3A": 2150,
+                "2A": 3450,
+                "1A": 5200
+            },
+            "days": "M T W T F S S"
+        },
+        {
+            "train_number": "12321",
+            "train_name": "Howrah Mail",
+            "source": "Mumbai",
+            "source_alias": [
+                "Mumbai",
+                "CSMT",
+                "Chhatrapati Shivaji Maharaj Terminus"
+            ],
+            "destination": "Kolkata",
+            "destination_alias": [
+                "Kolkata",
+                "Howrah",
+                "HWH"
+            ],
+            "departure": "19:00",
+            "arrival": "11:05",
+            "duration": "16h 05m",
+            "class": [
+                "SL",
+                "3A",
+                "2A",
+                "1A"
+            ],
+            "price": {
+                "SL": 1100,
+                "3A": 2000,
+                "2A": 3300,
+                "1A": 5000
+            },
+            "days": "M T W T F S S"
+        }
+    ]
+}
